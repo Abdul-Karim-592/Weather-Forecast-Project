@@ -1,0 +1,132 @@
+body {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    min-height: 100vh;
+}
+
+.container-fluid {
+    padding: 20px;
+}
+
+.header {
+    text-align: center;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+}
+
+.location-badge {
+    background: rgba(0, 0, 0, 0.3);
+    display: inline-block;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9em;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    margin-bottom: 20px;
+    border: none;
+}
+
+.card-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-radius: 15px 15px 0 0;
+    padding: 15px 20px;
+}
+
+.card-header h3 {
+    margin: 0;
+    font-size: 1.2em;
+}
+
+.weather-card {
+    text-align: center;
+    padding: 15px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.weather-card h4 {
+    font-size: 0.9em;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.weather-card .value {
+    font-size: 2em;
+    font-weight: bold;
+    color: #667eea;
+    margin: 0;
+}
+
+.weather-card .unit {
+    color: #666;
+    font-size: 0.8em;
+}
+
+.footer {
+    text-align: center;
+    color: white;
+    padding: 20px;
+    margin-top: 20px;
+    font-size: 0.8em;
+    opacity: 0.8;
+}
+
+.table {
+    margin: 0;
+}
+
+.table th {
+    background: #667eea;
+    color: white;
+    border: none;
+}
+
+.target-success {
+    color: #28a745;
+    font-size: 3em;
+    margin: 20px;
+}
+
+.target-fail {
+    color: #dc3545;
+    font-size: 3em;
+    margin: 20px;
+}
+
+.improvement {
+    font-size: 1.5em;
+    margin: 10px;
+}
+
+.target-text {
+    font-size: 1em;
+    margin: 10px;
+}
+
+.text-success {
+    color: #28a745;
+}
+
+.text-danger {
+    color: #dc3545;
+}
+
+canvas {
+    max-height: 300px;
+    width: 100%;
+}

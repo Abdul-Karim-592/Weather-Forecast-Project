@@ -1,0 +1,9 @@
+Model,Metric,Value,Unit
+LSTM,Temperature MAE,2.5853137771597425,°C
+LSTM,Temperature RMSE,2.9502616682984666,°C
+LSTM,Precipitation MAE,1.213223906556127,mm
+LSTM,Precipitation RMSE,1.6104665353072216,mm
+Persistence,Temperature MAE,4.295203403765142,°C
+Persistence,Temperature RMSE,5.4085608991759315,°C
+Persistence,Precipitation MAE,1.6651506299468015,mm
+Persistence,Precipitation RMSE,2.3582114543530572,mm
